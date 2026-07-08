@@ -3,7 +3,7 @@
 [![Netlify Status](https://api.netlify.com/api/v1/badges/main/deploy-status)](https://advocateazmiandpartners.netlify.app/)
 > **Live Demo:** [advocateazmiandpartners.netlify.app](https://advocateazmiandpartners.netlify.app/)
 
-Sebuah platform website *company profile* premium, modern, dan responsif yang dirancang untuk **Azmi Rizkulloh & Partners (Counselors at Law)**. Project ini dibangun untuk merepresentasikan sebuah firma hukum papan atas yang bergerak di bidang Hukum Korporasi, Litigasi Komersial, Kekayaan Intelektual, dan Hukum Internasional dengan standar profesional global.
+Sebuah platform website *company profile* premium, modern, dan responsif yang dirancang oleh **Azmi Rizkulloh & Partners (Counselors at Law)**. Project ini dibangun untuk merepresentasikan sebuah firma hukum papan atas yang bergerak di bidang Hukum Korporasi, Litigasi Komersial, Kekayaan Intelektual, Hukum Internasional, Hukum Perdata, dan Hukum Pidana, dengan standar profesional global.
 
 ## 📌 Pemenuhan Kriteria 
 
