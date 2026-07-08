@@ -32,6 +32,7 @@ Project ini dikembangkan dengan memprioritaskan lima pilar evaluasi utama:
 
 * **HTML5:** Struktur dokumen semantik dan arsitektur konten.
 * **CSS3:** Desain tata letak, tipografi, variabel sistem warna, dan animasi transisi.
+* **JavaScript (Vanilla/ES6+):** Logika antarmuka interaktif, manipulasi elemen dinamis (DOM), fungsionalitas menu *dropdown*, dan kontrol efek *smooth scrolling*.
 * **Netlify:** Infrastruktur *cloud hosting* untuk implementasi integrasi berkelanjutan (*Continuous Integration & Deployment*).
 
 * © 2026 Azmi Rizkulloh & Partners. All Rights Reserved.
