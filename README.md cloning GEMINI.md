@@ -5,9 +5,7 @@
 
 Sebuah platform website *company profile* premium, modern, dan responsif yang dirancang untuk **Azmi Rizkulloh & Partners (Counselors at Law)**. Project ini dibangun untuk merepresentasikan sebuah firma hukum papan atas yang bergerak di bidang Hukum Korporasi, Litigasi Komersial, Kekayaan Intelektual, dan Hukum Internasional dengan standar profesional global.
 
----
-
-## 📌 Pemenuhan Kriteria Penilaian LabFSH
+## 📌 Pemenuhan Kriteria Penilaian
 
 Project ini dikembangkan dengan memprioritaskan lima pilar evaluasi utama:
 
@@ -30,26 +28,11 @@ Project ini dikembangkan dengan memprioritaskan lima pilar evaluasi utama:
 * **Section "Wawasan Hukum" (Legal Insights):** Menyediakan ruang khusus publikasi artikel analisis regulasi terkini (seperti dampak AI generatif terhadap Hak Kekayaan Intelektual dan analisis arbitrase SIAC), menunjukkan bahwa firma hukum ini adaptif dan berbasis pengetahuan modern.
 * **International Trust Badge Integration:** Menyertakan komponen visual pemeringkat hukum internasional terkemuka (*The Legal 500, Chambers & Partners, Asialaw*) untuk meningkatkan konversi dan kredibilitas di ruang digital.
 
----
-
 ## 🛠️ Teknologi yang Digunakan
 
 * **HTML5:** Struktur dokumen semantik dan arsitektur konten.
 * **CSS3:** Desain tata letak, tipografi, variabel sistem warna, dan animasi transisi.
 * **Netlify:** Infrastruktur *cloud hosting* untuk implementasi integrasi berkelanjutan (*Continuous Integration & Deployment*).
 
----
 
-## 🚀 Instruksi Setup & Instalasi Lokal
-
-Untuk menjalankan project ini di komputer lokal Anda, ikuti langkah-langkah mudah berikut:
-
-### Prasyarat
-Pastikan Anda sudah menginstal [Git](https://git-scm.com/) pada perangkat Anda.
-
-### Langkah-Langkah
-
-1. **Clone Repository**
-   Buka terminal atau command prompt, lalu jalankan perintah berikut:
-   ```bash
-   git clone [https://github.com/username/nama-repository-anda.git](https://github.com/username/nama-repository-anda.git)
+© 2026 Azmi Rizkulloh & Partners. All Rights Reserved.
