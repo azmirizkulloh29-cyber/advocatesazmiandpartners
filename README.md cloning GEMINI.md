@@ -21,7 +21,7 @@ Project ini dikembangkan dengan memprioritaskan lima pilar evaluasi utama:
 
 ### 3. UI/UX (User Interface & User Experience)
 * **Desain Otoritatif & Elegan:** Menggunakan palet warna profesional (kombinasi *Deep Corporate Blue*, aksen emas/putih, dan latar belakang bersih) yang disesuaikan dengan psikologi industri hukum untuk membangun impresi kepercayaan instan.
-* **Responsif Multi-Perangkat:** Menggunakan pendekatan desain modern yang adaptif di berbagai resolusi layar—mulai dari *smartphone*, tablet, hingga layar dekstop monitor beresolusi tinggi.
+* **Responsif Multi-Perangkat:** Menggunakan pendekatan desain modern yang adaptif di berbagai resolusi layar mulai dari *smartphone*, tablet, hingga layar dekstop monitor beresolusi tinggi.
 * **Tipografi Presisi:** Penataan kontras teks, *line-spacing* (1.25), dan *padding* yang memberikan kenyamanan membaca tingkat tinggi bagi calon klien yang meninjau dokumen atau artikel hukum.
 
 ### 4. Kreativitas & Inovasi (Creativity)
